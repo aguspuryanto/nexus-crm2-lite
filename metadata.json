@@ -1,0 +1,8 @@
+{
+  "name": "NexusCRM Pro",
+  "description": "A high-performance enterprise CRM with built-in marketing automation, secure activity logging, and AI-powered content generation.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
